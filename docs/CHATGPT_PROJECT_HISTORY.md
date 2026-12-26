@@ -95,3 +95,10 @@ Assistant (résumé non verbatim) : quatrième rotation de dépôts, interventio
 
 
 > Consolidation 29/10/2026 : PR #5 intégrée dans la branche unique PR #4 ; IA à trois difficultés et prise en passant de la PR #4 préservées.
+
+## 2026-12-26 — Comparer les rencontres de campagne
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Les 54 groupes issus de 81 rencontres synthétiques concordent exactement, y compris les intervalles de Wilson. Aucun historique personnel lu. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
